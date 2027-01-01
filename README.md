@@ -285,6 +285,7 @@ This repository helps me:
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/khushi-Dubey11/leetcode_solutions/tree/master/0278-first-bad-version) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/khushi-Dubey11/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/khushi-Dubey11/leetcode_solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/khushi-Dubey11/leetcode_solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -550,4 +551,8 @@ This repository helps me:
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khushi-Dubey11/leetcode_solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/khushi-Dubey11/leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
